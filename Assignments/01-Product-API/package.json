@@ -14,7 +14,7 @@
     "rest-api",
     "crud"
   ],
-  "author": "Student",
+  "author": "Pratha Kaushik",
   "license": "ISC",
   "dependencies": {
     "express": "^5.1.0"

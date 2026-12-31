@@ -2,7 +2,7 @@
   "name": "railway-graphql",
   "version": "1.0.0",
   "private": true,
-  "author": "Hariom Mourya",
+  "author": "Pratha Kaushik",
   "engines": {
     "node": ">=22.13"
   },
