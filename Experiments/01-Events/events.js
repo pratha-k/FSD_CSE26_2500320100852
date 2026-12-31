@@ -17,7 +17,7 @@ session.once('exit', () => console.log('Session closed'));
 const button = new Button();
 button.addEventListener('click', event => {
   console.log('Received', event.type);
-  session.greet('Hariom');
+  session.greet('Pratha Kaushik');
 });
 button.click();
 session.exit();

@@ -1,6 +1,6 @@
 # Experiment 09 · Student REST API
 
-FSD Workshop-I · 25VA351 · Semester III · Hariom Mourya
+FSD Workshop-I · 25VA351 · Semester III · Pratha Kaushik
 
 Use Node.js 22 or later. Run `npm install` and `npm start` from this directory. The default port is 3000.
 
