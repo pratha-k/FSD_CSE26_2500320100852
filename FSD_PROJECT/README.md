@@ -1,6 +1,5 @@
 # CareerConnect — Online Job & Internship Portal
 
-[![Deploy to GitHub Pages](https://github.com/priyanshupal3110-ai/FSD_PROJECT_SEM-III-CSE--26/actions/workflows/deploy.yml/badge.svg)](https://github.com/priyanshupal3110-ai/FSD_PROJECT_SEM-III-CSE--26/actions/workflows/deploy.yml)
 ![React](https://img.shields.io/badge/Frontend-React%2018%20%2B%20Vite-2878D0?logo=react&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-123B66?logo=nodedotjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/Database-MongoDB%20(Scaffold)-47A248?logo=mongodb&logoColor=white)
@@ -8,9 +7,8 @@
 
 **CareerConnect** is a modern, responsive **Online Job and Internship Portal** built for **FSD Project (SEM-III CSE-26)**. It connects college students and freshers with verified companies through dedicated **Student** and **Recruiter** dashboards, reusable React components, role-based routing, and a structured Express/MongoDB backend scaffold ready for full API integration.
 
-### 🌐 Live Deployment
-- **Live Demo (GitHub Pages):** https://priyanshupal3110-ai.github.io/FSD_PROJECT_SEM-III-CSE--26/
-- **Repository:** https://github.com/priyanshupal3110-ai/FSD_PROJECT_SEM-III-CSE--26
+### 🌐 Repository
+- **Repository:** https://github.com/pratha-k/FSD_CSE26_2500320100852/tree/main/FSD_PROJECT
 
 > **Note on Authentication:** The live GitHub Pages deployment runs the **frontend phase (Parts 1–3)** using React Context and `localStorage` for demonstration persistence. Real backend security (`bcryptjs` password hashing, JWT authentication, MongoDB storage, and Multer resume uploads) is scaffolded in `backend/` and planned for Parts 6–10.
 
@@ -204,8 +202,8 @@ Use these pre-seeded accounts (or register your own account on `/register`):
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/priyanshupal3110-ai/FSD_PROJECT_SEM-III-CSE--26.git
-cd FSD_PROJECT_SEM-III-CSE--26
+git clone https://github.com/pratha-k/FSD_CSE26_2500320100852.git
+cd FSD_CSE26_2500320100852/FSD_PROJECT
 ```
 
 ### 2. Run the Frontend
@@ -234,9 +232,7 @@ Verify the health endpoint at **http://localhost:5000/api/health**.
 
 ## ☁️ GitHub Pages Deployment
 
-Deployment is automated via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml):
-1. Every push to `main` installs frontend dependencies (`npm ci`), builds with `GITHUB_PAGES=true` (setting Vite `base` to `/FSD_PROJECT_SEM-III-CSE--26/`), copies `dist/index.html` to `dist/404.html` for React Router SPA refresh support, and deploys to GitHub Pages.
-2. Live URL: **https://priyanshupal3110-ai.github.io/FSD_PROJECT_SEM-III-CSE--26/**
+If you enable GitHub Pages with a workflow file (e.g. `.github/workflows/deploy.yml`), build the frontend with `GITHUB_PAGES=true` (setting Vite `base` to match your repository name) and copy `dist/index.html` to `dist/404.html` for React Router SPA refresh support.
 
 ---
 
@@ -272,5 +268,5 @@ Deployment is automated via [`.github/workflows/deploy.yml`](.github/workflows/d
 ---
 
 ## 👤 Author
-**Priyanshu Pal** — SEM-III CSE-26  
-GitHub: [@priyanshupal3110-ai](https://github.com/priyanshupal3110-ai)
+**Pratha Kaushik** — SEM-III CSE-26  
+GitHub: [@pratha-k](https://github.com/pratha-k)
